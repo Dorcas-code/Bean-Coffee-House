@@ -1,0 +1,94 @@
+:root {
+  --bs-body-bg: #f6f3ee; /* Dark mode override */
+  --bs-primary: #2a2a2a; /* Changes primary elements */
+  --bs-secondary: #d8d4cc;
+  --bs-light: #e8e5df;
+  --heading-color: #3a3732;
+  --paragraph-color: #5a5854;
+  --badge-light-text: #b0a090;
+  --badge-primary-text: #6a6560;
+}
+
+body {
+  background-color: var(--bs-body-bg) !important;
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+.bg-secondary {
+  background-color: var(--bs-secondary) !important;
+}
+
+.bg-light {
+  background-color: var(--bs-light) !important;
+}
+
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.text-secondary {
+  color: var(--paragraph-color) !important;
+}
+
+.text-light {
+  color: var(--badge-light-text) !important;
+  font-weight: 500 !important;
+}
+
+.text-dark {
+  color: var(--badge-primary-text) !important;
+  font-weight: 500 !important;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: var(--bs-light) !important;
+  font-family: "DM Mono", monospace;
+}
+
+.custom-card-img {
+  width: 100%;
+  height: 200px; /* Set your desired fixed height here */
+  object-fit: cover; /* Crops the image to fit without stretching */
+}
+
+.custom-img {
+  width: 600px;
+  height: 400px; /* Set your desired fixed height here */
+  object-fit: cover; /* Crops the image to fit without stretching */
+}
+
+.blockquote {
+  color: #4a4744 !important;
+  justify-content: center;
+  max-width: 477px;
+}
+
+.blockquote-footer {
+  font-family: "DM Mono", monospace;
+  color: #aaaaaa !important;
+}
+
+.blockquote img {
+  display: inline-block;
+  text-align: center;
+
+  fill: #c8a84b !important;
+  max-width: 97px !important;
+}
+
+.blockquote img path {
+  fill: #c8a84b !important;
+}
+
+.footer .navbar-brand {
+  font-size: medium !important;
+}
+
+.footer .nav-item a {
+  font-size: small !important;
+}
